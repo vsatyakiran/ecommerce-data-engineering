@@ -8,9 +8,21 @@ from dimensions.dim_customer import build_dim_customer
 from dimensions.dim_product import build_dim_product
 from dimensions.dim_category import build_dim_category
 from dimensions.dim_address import build_dim_address
+from dimensions.dim_payment_method import build_dim_payment_method
+
+
+from utils.unknown_members import build_unknown_members
+
+
+from facts.fact_orders import build_fact_orders
 
 build_dim_date(spark)
 build_dim_customer(spark)
 build_dim_product(spark)
 build_dim_category(spark)
 build_dim_address(spark)
+build_dim_payment_method(spark)
+
+build_unknown_members(spark)
+
+build_fact_orders(spark)
