@@ -50,4 +50,6 @@ def build_unknown_members(spark):
     ensure_unknown_member(
         spark, "dim_address", "address_key"
     )
+    ensure_unknown_member(spark, "dim_product", "product_key")
+    ensure_unknown_member(spark, "dim_category", "category_key")
     print("Unknown dimension members ensured successfully")

@@ -15,6 +15,9 @@ from utils.unknown_members import build_unknown_members
 
 
 from facts.fact_orders import build_fact_orders
+from facts.fact_order_items import build_fact_order_items
+from facts.fact_payments import build_fact_payments
+
 
 build_dim_date(spark)
 build_dim_customer(spark)
@@ -26,3 +29,5 @@ build_dim_payment_method(spark)
 build_unknown_members(spark)
 
 build_fact_orders(spark)
+build_fact_order_items(spark)
+build_fact_payments(spark)
