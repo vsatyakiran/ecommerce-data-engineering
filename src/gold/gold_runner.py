@@ -3,7 +3,7 @@ import os
 from importlib import import_module
 from pyspark.sql import SparkSession
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.abspath("."))
 
 TASK_CONFIG = {
     "dim_date": (
